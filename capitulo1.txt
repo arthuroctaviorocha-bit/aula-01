@@ -1,0 +1,13 @@
+<HTML>
+
+<HEAD>
+<TITLE>1 - introduçao</TITLE>
+    <script languagem="JavaScript" src="geral.js"></script>
+</HEAD>
+
+<BODY>
+    <SCRIPT>titulo();</SCRIPT>
+    <H2>capitulo1 - introduçao</H2>
+    <p>Blá blá blá...</p>
+    <SCRIPT>Rodape();</SCRIPT>
+    </BODY>
